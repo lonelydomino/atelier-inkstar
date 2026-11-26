@@ -93,7 +93,7 @@ atelier-inkstar/
 | Chizuru mascot (`public/chizuru/mascot.png`) | 🟡 Temporary (part 2 portrait) |
 | Anya mascot | ⬜ Not on site yet |
 | Featured sticker mockups (8 products) | ✅ Treasure collection section |
-| Dedicated OG share image | ⬜ Metadata present; no custom OG image asset yet |
+| Dedicated OG share image | ✅ `public/og.png` + opengraph/twitter image routes |
 
 ---
 
@@ -237,11 +237,10 @@ Build a beautiful premium landing page first.
 
 ### Phase 1 — remaining before “complete”
 
-- [ ] Dedicated OG / social share image (metadata exists without custom image)
 - [ ] Lighthouse / Core Web Vitals pass on mobile
 - [ ] Anya mascot section (optional for Phase 1 exit)
 
-~~Final Chizuru / newsletter / Vercel connect~~ — Chizuru treated as good enough; `.com` is live; **newsletter deferred to a later phase** (see Phase 8).
+~~Final Chizuru / newsletter / Vercel / OG~~ — Chizuru good enough; `.com` live; newsletter → Phase 8; **OG share image done**.
 
 ### Phase 1 — done since original plan (commit-backed)
 
@@ -505,7 +504,7 @@ The website is not just a store — it is the **master operating system** for th
 | 5 | Social profile URLs (Instagram, Pixiv) | ✅ Done |
 | 6 | Product images for featured grid | ✅ Mockups in place |
 | 7 | Optional: Anya mascot art for Phase 1 | ⬜ Open |
-| 8 | Optional: dedicated OG share image | ⬜ Open |
+| 8 | Optional: dedicated OG share image | ✅ Done |
 
 ---
 

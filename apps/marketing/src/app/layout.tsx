@@ -28,6 +28,22 @@ export const metadata: Metadata = {
     description: brand.description,
     siteName: brand.name,
     type: "website",
+    locale: "en_US",
+    url: "https://atelierinkstar.com",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: `${brand.name} — Premium anime stickers & collectibles`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: brand.name,
+    description: brand.description,
+    images: ["/og.png"],
   },
 };
 
